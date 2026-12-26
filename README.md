@@ -184,6 +184,8 @@ runs, and after 10 minutes the table goes dark until a button is pressed.
 
 ## Bill of Material and build guide (PDF)
 
+- **Bill of Material (web page):** [open in the browser](https://toolknox.github.io/hawkridge-led-button-game-table/bill-of-material.html) - click straight through to each part.
+- More Hawkridge builds: [browse every project with its parts list](https://toolknox.github.io/?utm_source=github&utm_medium=readme&utm_campaign=led-button-game-table)
 - [Bill of Material (PDF)](docs/LED%20Button%20Game%20Table%20-%2016%20Lit%20Arcade%20Buttons%2C%20Five%20Games%20-%20Bill%20of%20Material.pdf) - every part to buy, with shop links.
 - [Build Guide (PDF)](docs/LED%20Button%20Game%20Table%20-%2016%20Lit%20Arcade%20Buttons%2C%20Five%20Games%20-%20Build%20Guide.pdf)
 
