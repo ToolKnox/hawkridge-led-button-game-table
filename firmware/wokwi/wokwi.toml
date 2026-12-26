@@ -1,0 +1,6 @@
+# Wokwi simulation of the LED button game table firmware (Wokwi for VS Code or the Wokwi CLI).
+# Build first: arduino-cli compile --fqbn esp32:esp32:esp32s3:CDCOnBoot=cdc --output-dir firmware/build firmware/led_button_game_table
+[wokwi]
+version = 1
+firmware = '../build/led_button_game_table.ino.merged.bin'
+elf = '../build/led_button_game_table.ino.elf'

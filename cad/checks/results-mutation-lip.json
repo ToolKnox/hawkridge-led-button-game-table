@@ -1,0 +1,1878 @@
+{
+ "ok": false,
+ "mutation": "lip",
+ "stl": {
+  "top-tile": {
+   "triangles": 12252,
+   "vertices": 6112,
+   "non_manifold_edges": 0,
+   "misoriented_edges": 0,
+   "degenerate": 0,
+   "bbox": [
+    -73.9,
+    -73.9,
+    0.0,
+    73.9,
+    73.9,
+    6.0
+   ],
+   "cad_bbox": [
+    -73.9,
+    -73.9,
+    0.0,
+    73.9,
+    73.9,
+    6.0
+   ],
+   "bbox_max_dev": 0.0,
+   "fits_bed": true,
+   "qty": 4,
+   "solid_cm3": 34.5,
+   "est_g": 42.7,
+   "est_min": 72.0
+  },
+  "tray": {
+   "triangles": 3966,
+   "vertices": 1973,
+   "non_manifold_edges": 0,
+   "misoriented_edges": 0,
+   "degenerate": 0,
+   "bbox": [
+    -73.9,
+    -73.9,
+    0.0,
+    73.9,
+    73.9,
+    63.0
+   ],
+   "cad_bbox": [
+    -73.9,
+    -73.9,
+    0.0,
+    73.9,
+    73.9,
+    63.0
+   ],
+   "bbox_max_dev": 0.0,
+   "fits_bed": true,
+   "qty": 3,
+   "solid_cm3": 123.7,
+   "est_g": 153.4,
+   "est_min": 258.0
+  },
+  "power-tray": {
+   "triangles": 12090,
+   "vertices": 6025,
+   "non_manifold_edges": 0,
+   "misoriented_edges": 0,
+   "degenerate": 0,
+   "bbox": [
+    -73.9,
+    -73.9,
+    0.0,
+    73.9,
+    73.9,
+    63.0
+   ],
+   "cad_bbox": [
+    -73.9,
+    -73.9,
+    0.0,
+    73.9,
+    73.9,
+    63.0
+   ],
+   "bbox_max_dev": 0.0,
+   "fits_bed": true,
+   "qty": 1,
+   "solid_cm3": 128.5,
+   "est_g": 159.3,
+   "est_min": 268.0
+  },
+  "halo-ring": {
+   "triangles": 2032,
+   "vertices": 1016,
+   "non_manifold_edges": 0,
+   "misoriented_edges": 0,
+   "degenerate": 0,
+   "bbox": [
+    -32.0,
+    -31.9901,
+    0.0,
+    32.0,
+    31.9901,
+    8.0
+   ],
+   "cad_bbox": [
+    -32.0,
+    -32.0,
+    0.0,
+    32.0,
+    32.0,
+    8.0
+   ],
+   "bbox_max_dev": 0.0099,
+   "fits_bed": true,
+   "qty": 16,
+   "solid_cm3": 16.3,
+   "est_g": 12.6,
+   "est_min": 21.0
+  }
+ },
+ "print_total": {
+  "est_g": 992.0,
+  "est_h": 27.8,
+  "prints": 24
+ },
+ "parts": 154,
+ "interference": {
+  "rest": [
+   {
+    "a": "insert_Q0_0",
+    "b": "tray_Q0",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert (melt-in)"
+   },
+   {
+    "a": "insert_Q0_1",
+    "b": "tray_Q0",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert (melt-in)"
+   },
+   {
+    "a": "insert_Q0_2",
+    "b": "tray_Q0",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert (melt-in)"
+   },
+   {
+    "a": "insert_Q0_3",
+    "b": "tray_Q0",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert (melt-in)"
+   },
+   {
+    "a": "insert_Q1_0",
+    "b": "tray_Q1",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert (melt-in)"
+   },
+   {
+    "a": "insert_Q1_1",
+    "b": "tray_Q1",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert (melt-in)"
+   },
+   {
+    "a": "insert_Q1_2",
+    "b": "tray_Q1",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert (melt-in)"
+   },
+   {
+    "a": "insert_Q1_3",
+    "b": "tray_Q1",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert (melt-in)"
+   },
+   {
+    "a": "insert_Q2_0",
+    "b": "tray_Q2",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert (melt-in)"
+   },
+   {
+    "a": "insert_Q2_1",
+    "b": "tray_Q2",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert (melt-in)"
+   },
+   {
+    "a": "insert_Q2_2",
+    "b": "tray_Q2",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert (melt-in)"
+   },
+   {
+    "a": "insert_Q2_3",
+    "b": "tray_Q2",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert (melt-in)"
+   },
+   {
+    "a": "insert_Q3_0",
+    "b": "tray_Q3",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert (melt-in)"
+   },
+   {
+    "a": "insert_Q3_1",
+    "b": "tray_Q3",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert (melt-in)"
+   },
+   {
+    "a": "insert_Q3_2",
+    "b": "tray_Q3",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert (melt-in)"
+   },
+   {
+    "a": "insert_Q3_3",
+    "b": "tray_Q3",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert (melt-in)"
+   },
+   {
+    "a": "screw_disp0",
+    "b": "tray_Q0",
+    "volume_mm3": 4.1846,
+    "declared": "self-tapping thread in a 1.7 mm pilot"
+   },
+   {
+    "a": "screw_disp1",
+    "b": "tray_Q0",
+    "volume_mm3": 4.1846,
+    "declared": "self-tapping thread in a 1.7 mm pilot"
+   },
+   {
+    "a": "screw_disp2",
+    "b": "tray_Q0",
+    "volume_mm3": 4.1846,
+    "declared": "self-tapping thread in a 1.7 mm pilot"
+   },
+   {
+    "a": "screw_disp3",
+    "b": "tray_Q0",
+    "volume_mm3": 4.1846,
+    "declared": "self-tapping thread in a 1.7 mm pilot"
+   },
+   {
+    "a": "screw_perf0",
+    "b": "tray_Q0",
+    "volume_mm3": 3.8359,
+    "declared": "self-tapping thread in a 1.7 mm pilot"
+   },
+   {
+    "a": "screw_perf1",
+    "b": "tray_Q0",
+    "volume_mm3": 3.8359,
+    "declared": "self-tapping thread in a 1.7 mm pilot"
+   },
+   {
+    "a": "screw_perf2",
+    "b": "tray_Q0",
+    "volume_mm3": 3.8359,
+    "declared": "self-tapping thread in a 1.7 mm pilot"
+   },
+   {
+    "a": "screw_perf3",
+    "b": "tray_Q0",
+    "volume_mm3": 3.8359,
+    "declared": "self-tapping thread in a 1.7 mm pilot"
+   }
+  ],
+  "pressed": [
+   {
+    "a": "insert_Q0_0",
+    "b": "tray_Q0",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert (melt-in)"
+   },
+   {
+    "a": "insert_Q0_1",
+    "b": "tray_Q0",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert (melt-in)"
+   },
+   {
+    "a": "insert_Q0_2",
+    "b": "tray_Q0",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert (melt-in)"
+   },
+   {
+    "a": "insert_Q0_3",
+    "b": "tray_Q0",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert (melt-in)"
+   },
+   {
+    "a": "insert_Q1_0",
+    "b": "tray_Q1",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert (melt-in)"
+   },
+   {
+    "a": "insert_Q1_1",
+    "b": "tray_Q1",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert (melt-in)"
+   },
+   {
+    "a": "insert_Q1_2",
+    "b": "tray_Q1",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert (melt-in)"
+   },
+   {
+    "a": "insert_Q1_3",
+    "b": "tray_Q1",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert (melt-in)"
+   },
+   {
+    "a": "insert_Q2_0",
+    "b": "tray_Q2",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert (melt-in)"
+   },
+   {
+    "a": "insert_Q2_1",
+    "b": "tray_Q2",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert (melt-in)"
+   },
+   {
+    "a": "insert_Q2_2",
+    "b": "tray_Q2",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert (melt-in)"
+   },
+   {
+    "a": "insert_Q2_3",
+    "b": "tray_Q2",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert (melt-in)"
+   },
+   {
+    "a": "insert_Q3_0",
+    "b": "tray_Q3",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert (melt-in)"
+   },
+   {
+    "a": "insert_Q3_1",
+    "b": "tray_Q3",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert (melt-in)"
+   },
+   {
+    "a": "insert_Q3_2",
+    "b": "tray_Q3",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert (melt-in)"
+   },
+   {
+    "a": "insert_Q3_3",
+    "b": "tray_Q3",
+    "volume_mm3": 15.0419,
+    "declared": "heat-set insert (melt-in)"
+   },
+   {
+    "a": "screw_disp0",
+    "b": "tray_Q0",
+    "volume_mm3": 4.1846,
+    "declared": "self-tapping thread in a 1.7 mm pilot"
+   },
+   {
+    "a": "screw_disp1",
+    "b": "tray_Q0",
+    "volume_mm3": 4.1846,
+    "declared": "self-tapping thread in a 1.7 mm pilot"
+   },
+   {
+    "a": "screw_disp2",
+    "b": "tray_Q0",
+    "volume_mm3": 4.1846,
+    "declared": "self-tapping thread in a 1.7 mm pilot"
+   },
+   {
+    "a": "screw_disp3",
+    "b": "tray_Q0",
+    "volume_mm3": 4.1846,
+    "declared": "self-tapping thread in a 1.7 mm pilot"
+   },
+   {
+    "a": "screw_perf0",
+    "b": "tray_Q0",
+    "volume_mm3": 3.8359,
+    "declared": "self-tapping thread in a 1.7 mm pilot"
+   },
+   {
+    "a": "screw_perf1",
+    "b": "tray_Q0",
+    "volume_mm3": 3.8359,
+    "declared": "self-tapping thread in a 1.7 mm pilot"
+   },
+   {
+    "a": "screw_perf2",
+    "b": "tray_Q0",
+    "volume_mm3": 3.8359,
+    "declared": "self-tapping thread in a 1.7 mm pilot"
+   },
+   {
+    "a": "screw_perf3",
+    "b": "tray_Q0",
+    "volume_mm3": 3.8359,
+    "declared": "self-tapping thread in a 1.7 mm pilot"
+   }
+  ],
+  "pairs_checked": [
+   335,
+   367
+  ],
+  "undeclared": []
+ },
+ "holes": [
+  {
+   "item": "tile screw Q0.0 M3x8 ISO 4762",
+   "parts": {
+    "tile_Q0": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "tray_Q0": {
+     "hole_d": 4.0,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "insert_Q0_0": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "screw_Q0_0": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "tile screw Q0.1 M3x8 ISO 4762",
+   "parts": {
+    "tile_Q0": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "tray_Q0": {
+     "hole_d": 4.0,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "insert_Q0_1": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "screw_Q0_1": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "tile screw Q0.2 M3x8 ISO 4762",
+   "parts": {
+    "tile_Q0": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "tray_Q0": {
+     "hole_d": 4.0,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "insert_Q0_2": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "screw_Q0_2": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "tile screw Q0.3 M3x8 ISO 4762",
+   "parts": {
+    "tile_Q0": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "tray_Q0": {
+     "hole_d": 4.0,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "insert_Q0_3": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "screw_Q0_3": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "tile screw Q3.0 M3x8 ISO 4762",
+   "parts": {
+    "tile_Q3": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "tray_Q3": {
+     "hole_d": 4.0,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "insert_Q3_0": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "screw_Q3_0": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "tile screw Q3.1 M3x8 ISO 4762",
+   "parts": {
+    "tile_Q3": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "tray_Q3": {
+     "hole_d": 4.0,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "insert_Q3_1": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "screw_Q3_1": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "tile screw Q3.2 M3x8 ISO 4762",
+   "parts": {
+    "tile_Q3": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "tray_Q3": {
+     "hole_d": 4.0,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "insert_Q3_2": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "screw_Q3_2": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "tile screw Q3.3 M3x8 ISO 4762",
+   "parts": {
+    "tile_Q3": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "tray_Q3": {
+     "hole_d": 4.0,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "insert_Q3_3": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "screw_Q3_3": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "tile screw Q2.0 M3x8 ISO 4762",
+   "parts": {
+    "tile_Q2": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "tray_Q2": {
+     "hole_d": 4.0,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "insert_Q2_0": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "screw_Q2_0": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "tile screw Q2.1 M3x8 ISO 4762",
+   "parts": {
+    "tile_Q2": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "tray_Q2": {
+     "hole_d": 4.0,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "insert_Q2_1": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "screw_Q2_1": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "tile screw Q2.2 M3x8 ISO 4762",
+   "parts": {
+    "tile_Q2": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "tray_Q2": {
+     "hole_d": 4.0,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "insert_Q2_2": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "screw_Q2_2": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "tile screw Q2.3 M3x8 ISO 4762",
+   "parts": {
+    "tile_Q2": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "tray_Q2": {
+     "hole_d": 4.0,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "insert_Q2_3": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "screw_Q2_3": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "tile screw Q1.0 M3x8 ISO 4762",
+   "parts": {
+    "tile_Q1": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "tray_Q1": {
+     "hole_d": 4.0,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "insert_Q1_0": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "screw_Q1_0": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "tile screw Q1.1 M3x8 ISO 4762",
+   "parts": {
+    "tile_Q1": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "tray_Q1": {
+     "hole_d": 4.0,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "insert_Q1_1": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "screw_Q1_1": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "tile screw Q1.2 M3x8 ISO 4762",
+   "parts": {
+    "tile_Q1": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "tray_Q1": {
+     "hole_d": 4.0,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "insert_Q1_2": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "screw_Q1_2": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "tile screw Q1.3 M3x8 ISO 4762",
+   "parts": {
+    "tile_Q1": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "tray_Q1": {
+     "hole_d": 4.0,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "insert_Q1_3": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "screw_Q1_3": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "button axis 00",
+   "parts": {
+    "halo_00": {
+     "hole_d": 30.1,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "tile_Q0": {
+     "hole_d": 64.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "btn_00": {
+     "hole_d": 29.8,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "cap_00": {
+     "hole_d": 26.2,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "pixel axis 00",
+   "parts": {
+    "pixel_00": {
+     "hole_d": 10.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "button axis 01",
+   "parts": {
+    "halo_01": {
+     "hole_d": 30.1,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "tile_Q0": {
+     "hole_d": 64.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "btn_01": {
+     "hole_d": 29.8,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "cap_01": {
+     "hole_d": 26.2,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "pixel axis 01",
+   "parts": {
+    "pixel_01": {
+     "hole_d": 10.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "button axis 02",
+   "parts": {
+    "halo_02": {
+     "hole_d": 30.1,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "tile_Q3": {
+     "hole_d": 64.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "btn_02": {
+     "hole_d": 29.8,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "cap_02": {
+     "hole_d": 26.2,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "pixel axis 02",
+   "parts": {
+    "pixel_02": {
+     "hole_d": 10.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "button axis 03",
+   "parts": {
+    "halo_03": {
+     "hole_d": 30.1,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "tile_Q3": {
+     "hole_d": 64.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "btn_03": {
+     "hole_d": 29.8,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "cap_03": {
+     "hole_d": 26.2,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "pixel axis 03",
+   "parts": {
+    "pixel_03": {
+     "hole_d": 10.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "button axis 10",
+   "parts": {
+    "halo_10": {
+     "hole_d": 30.1,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "tile_Q0": {
+     "hole_d": 64.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "btn_10": {
+     "hole_d": 29.8,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "cap_10": {
+     "hole_d": 26.2,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "pixel axis 10",
+   "parts": {
+    "pixel_10": {
+     "hole_d": 10.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "button axis 11",
+   "parts": {
+    "halo_11": {
+     "hole_d": 30.1,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "tile_Q0": {
+     "hole_d": 64.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "btn_11": {
+     "hole_d": 29.8,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "cap_11": {
+     "hole_d": 26.2,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "pixel axis 11",
+   "parts": {
+    "pixel_11": {
+     "hole_d": 10.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "button axis 12",
+   "parts": {
+    "halo_12": {
+     "hole_d": 30.1,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "tile_Q3": {
+     "hole_d": 64.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "btn_12": {
+     "hole_d": 29.8,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "cap_12": {
+     "hole_d": 26.2,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "pixel axis 12",
+   "parts": {
+    "pixel_12": {
+     "hole_d": 10.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "button axis 13",
+   "parts": {
+    "halo_13": {
+     "hole_d": 30.1,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "tile_Q3": {
+     "hole_d": 64.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "btn_13": {
+     "hole_d": 29.8,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "cap_13": {
+     "hole_d": 26.2,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "pixel axis 13",
+   "parts": {
+    "pixel_13": {
+     "hole_d": 10.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "button axis 20",
+   "parts": {
+    "halo_20": {
+     "hole_d": 30.1,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "tile_Q1": {
+     "hole_d": 64.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "btn_20": {
+     "hole_d": 29.8,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "cap_20": {
+     "hole_d": 26.2,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "pixel axis 20",
+   "parts": {
+    "pixel_20": {
+     "hole_d": 10.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "button axis 21",
+   "parts": {
+    "halo_21": {
+     "hole_d": 30.1,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "tile_Q1": {
+     "hole_d": 64.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "btn_21": {
+     "hole_d": 29.8,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "cap_21": {
+     "hole_d": 26.2,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "pixel axis 21",
+   "parts": {
+    "pixel_21": {
+     "hole_d": 10.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "button axis 22",
+   "parts": {
+    "halo_22": {
+     "hole_d": 30.1,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "tile_Q2": {
+     "hole_d": 64.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "btn_22": {
+     "hole_d": 29.8,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "cap_22": {
+     "hole_d": 26.2,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "pixel axis 22",
+   "parts": {
+    "pixel_22": {
+     "hole_d": 10.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "button axis 23",
+   "parts": {
+    "halo_23": {
+     "hole_d": 30.1,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "tile_Q2": {
+     "hole_d": 64.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "btn_23": {
+     "hole_d": 29.8,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "cap_23": {
+     "hole_d": 26.2,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "pixel axis 23",
+   "parts": {
+    "pixel_23": {
+     "hole_d": 10.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "button axis 30",
+   "parts": {
+    "halo_30": {
+     "hole_d": 30.1,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "tile_Q1": {
+     "hole_d": 64.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "btn_30": {
+     "hole_d": 29.8,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "cap_30": {
+     "hole_d": 26.2,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "pixel axis 30",
+   "parts": {
+    "pixel_30": {
+     "hole_d": 10.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "button axis 31",
+   "parts": {
+    "halo_31": {
+     "hole_d": 30.1,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "tile_Q1": {
+     "hole_d": 64.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "btn_31": {
+     "hole_d": 29.8,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "cap_31": {
+     "hole_d": 26.2,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "pixel axis 31",
+   "parts": {
+    "pixel_31": {
+     "hole_d": 10.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "button axis 32",
+   "parts": {
+    "halo_32": {
+     "hole_d": 30.1,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "tile_Q2": {
+     "hole_d": 64.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "btn_32": {
+     "hole_d": 29.8,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "cap_32": {
+     "hole_d": 26.2,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "pixel axis 32",
+   "parts": {
+    "pixel_32": {
+     "hole_d": 10.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "button axis 33",
+   "parts": {
+    "halo_33": {
+     "hole_d": 30.1,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "tile_Q2": {
+     "hole_d": 64.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "btn_33": {
+     "hole_d": 29.8,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "cap_33": {
+     "hole_d": 26.2,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "pixel axis 33",
+   "parts": {
+    "pixel_33": {
+     "hole_d": 10.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "wall bolt_S0 M3x10 + nut",
+   "parts": {
+    "tray_Q0": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "tray_Q3": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "bolt_S0": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "nut_S0": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "wall bolt_N0 M3x10 + nut",
+   "parts": {
+    "tray_Q1": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "tray_Q2": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "bolt_N0": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "nut_N0": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "wall bolt_W0 M3x10 + nut",
+   "parts": {
+    "tray_Q0": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "tray_Q1": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "bolt_W0": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "nut_W0": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "wall bolt_E0 M3x10 + nut",
+   "parts": {
+    "tray_Q3": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "tray_Q2": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "bolt_E0": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "nut_E0": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "wall bolt_S1 M3x10 + nut",
+   "parts": {
+    "tray_Q0": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "tray_Q3": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "bolt_S1": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "nut_S1": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "wall bolt_N1 M3x10 + nut",
+   "parts": {
+    "tray_Q1": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "tray_Q2": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "bolt_N1": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "nut_N1": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "wall bolt_W1 M3x10 + nut",
+   "parts": {
+    "tray_Q0": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "tray_Q1": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "bolt_W1": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "nut_W1": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "wall bolt_E1 M3x10 + nut",
+   "parts": {
+    "tray_Q3": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "tray_Q2": {
+     "hole_d": 3.4,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "bolt_E1": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "nut_E1": {
+     "hole_d": 3.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "perfboard screw 0 M2x6",
+   "parts": {
+    "tray_Q0": {
+     "hole_d": 1.7,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "perfboard": {
+     "hole_d": 2.0,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "screw_perf0": {
+     "hole_d": 2.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "perfboard screw 1 M2x6",
+   "parts": {
+    "tray_Q0": {
+     "hole_d": 1.7,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "perfboard": {
+     "hole_d": 2.0,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "screw_perf1": {
+     "hole_d": 2.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "perfboard screw 2 M2x6",
+   "parts": {
+    "tray_Q0": {
+     "hole_d": 1.7,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "perfboard": {
+     "hole_d": 2.0,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "screw_perf2": {
+     "hole_d": 2.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "perfboard screw 3 M2x6",
+   "parts": {
+    "tray_Q0": {
+     "hole_d": 1.7,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "perfboard": {
+     "hole_d": 2.0,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "screw_perf3": {
+     "hole_d": 2.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "display screw 0 M2x6",
+   "parts": {
+    "tray_Q0": {
+     "hole_d": 1.7,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "display": {
+     "hole_d": 2.2,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "screw_disp0": {
+     "hole_d": 2.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "display screw 1 M2x6",
+   "parts": {
+    "tray_Q0": {
+     "hole_d": 1.7,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "display": {
+     "hole_d": 2.2,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "screw_disp1": {
+     "hole_d": 2.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "display screw 2 M2x6",
+   "parts": {
+    "tray_Q0": {
+     "hole_d": 1.7,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "display": {
+     "hole_d": 2.2,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "screw_disp2": {
+     "hole_d": 2.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "display screw 3 M2x6",
+   "parts": {
+    "tray_Q0": {
+     "hole_d": 1.7,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "display": {
+     "hole_d": 2.2,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "screw_disp3": {
+     "hole_d": 2.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "DC jack axis",
+   "parts": {
+    "tray_Q0": {
+     "hole_d": 11.2,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "dcjack": {
+     "hole_d": 10.8,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  },
+  {
+   "item": "menu button axis",
+   "parts": {
+    "tray_Q0": {
+     "hole_d": 12.2,
+     "axis_offset": 0.0,
+     "ok": true
+    },
+    "menu": {
+     "hole_d": 12.0,
+     "axis_offset": 0.0,
+     "ok": true
+    }
+   }
+  }
+ ],
+ "holes_worst_offset": 0,
+ "travel": {
+  "steps": 144,
+  "min_clear": 1.95,
+  "worst": [
+   "33",
+   4.0,
+   "halo_33"
+  ]
+ },
+ "keepouts": {
+  "count": 53,
+  "blocked": []
+ },
+ "layout": {
+  "lip_in_S33_range_1.2-3.0": {
+   "value": 3.5,
+   "ok": false
+  },
+  "lip_in_S34_range_2.4-4.2": {
+   "value": 3.5,
+   "ok": true
+  },
+  "lip_le_S32_max_3.9": {
+   "value": 3.5,
+   "ok": true
+  },
+  "button_hole_30+-0.1_plus_print_comp": {
+   "value": 30.1,
+   "ok": true
+  },
+  "flange_covers_lip_rim (flange r > hole r)": {
+   "value": 2.1999999999999993,
+   "ok": true
+  },
+  "clip_room (halo body r - clip r)": {
+   "value": 1.0,
+   "ok": true
+  },
+  "halo_seated_on_cone (max gap)": {
+   "value": 0.0,
+   "ok": true
+  },
+  "halo_top_flush (max |z|)": {
+   "value": 0.0,
+   "ok": true
+  },
+  "pixel_board_inside_halo_body (r in, r out)": {
+   "value": [
+    19.15,
+    29.15
+   ],
+   "ok": true
+  },
+  "pixel_led_in_recess (max overlap mm3, max gap)": {
+   "value": [
+    0.0,
+    0.0
+   ],
+   "ok": true
+  },
+  "light_mixing_length (LED top -> halo top)": {
+   "value": 6.6,
+   "ok": true
+  },
+  "cable_windows_line_up (probe overlap mm3 S,N,W,E)": {
+   "value": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "ok": true
+  },
+  "module_gap (trays side by side)": {
+   "value": [
+    0.2,
+    0.2,
+    0.2,
+    0.2
+   ],
+   "ok": true
+  },
+  "module_fits_bed": {
+   "value": 147.8,
+   "ok": true
+  },
+  "power_budget_mA (LED cap + ESP32/display/buzzer 500) <= adapter 3000": {
+   "value": 2000,
+   "ok": true
+  },
+  "pixels_full_white_mA (uncapped, for the docs)": {
+   "value": 960,
+   "ok": true
+  }
+ },
+ "failures": [
+  "layout lip_in_S33_range_1.2-3.0: 3.5 "
+ ]
+}

@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1080" viewBox="0 0 1500 1080" font-family="Helvetica, Arial, sans-serif" font-size="13">
+<rect width="1500" height="1080" fill="#ffffff"/>
+<text x="30" y="40" font-size="20" font-weight="bold">LED button game table - wiring</text>
+<text x="30" y="64" font-size="12">Pin map is the single source for firmware-spec.md and the build guide. No mains anywhere: plug-in 5 V 3 A adapter only. All grounds are common.</text>
+<rect x="560" y="100" width="280" height="700" rx="8" fill="#e3f1f6" stroke="#333" stroke-width="1.5"/>
+<text x="700.0" y="120" text-anchor="middle" font-weight="bold">ESP32-S3-DevKitC-1</text>
+<text x="568" y="164" >GPIO4 BTN_00</text>
+<text x="568" y="198" >GPIO5 BTN_01</text>
+<text x="568" y="232" >GPIO6 BTN_02</text>
+<text x="568" y="266" >GPIO7 BTN_03</text>
+<text x="568" y="300" >GPIO15 BTN_10</text>
+<text x="568" y="334" >GPIO16 BTN_11</text>
+<text x="568" y="368" >GPIO17 BTN_12</text>
+<text x="568" y="402" >GPIO18 BTN_13</text>
+<text x="568" y="436" >GPIO8 BTN_20</text>
+<text x="568" y="470" >GPIO9 BTN_21</text>
+<text x="568" y="504" >GPIO10 BTN_22</text>
+<text x="568" y="538" >GPIO11 BTN_23</text>
+<text x="568" y="572" >GPIO12 BTN_30</text>
+<text x="568" y="606" >GPIO13 BTN_31</text>
+<text x="568" y="640" >GPIO14 BTN_32</text>
+<text x="568" y="674" >GPIO21 BTN_33</text>
+<text x="832" y="184" text-anchor="end">LED_DATA GPIO2</text>
+<text x="832" y="244" text-anchor="end">TM_CLK GPIO39</text>
+<text x="832" y="304" text-anchor="end">TM_DIO GPIO40</text>
+<text x="832" y="364" text-anchor="end">VSENSE GPIO1</text>
+<text x="832" y="424" text-anchor="end">BUZZER GPIO41</text>
+<text x="832" y="484" text-anchor="end">MENU GPIO42</text>
+<text x="700.0" y="736" text-anchor="middle" font-size="12">5V pin (from the 1N5819 cathode)</text>
+<text x="700.0" y="760" text-anchor="middle" font-size="12">GND pins (button chain, buzzer, menu)</text>
+<text x="700.0" y="784" text-anchor="middle" font-size="12">USB-C: flashing and console only</text>
+<rect x="40" y="100" width="420" height="660" rx="8" fill="#fff4cc" stroke="#333" stroke-width="1.5"/>
+<text x="250.0" y="120" text-anchor="middle" font-weight="bold">16 arcade buttons (30 mm, snap-in)</text>
+<text x="52" y="164" >button 00  (row 0, column 0)  terminal A</text>
+<path d="M460,160 H480 V160 H560" fill="none" stroke="#2a6a2a" stroke-width="1.6"/>
+<circle cx="460" cy="160" r="3" fill="#2a6a2a"/><circle cx="560" cy="160" r="3" fill="#2a6a2a"/>
+<text x="52" y="198" >button 01  (row 0, column 1)  terminal A</text>
+<path d="M460,194 H494 V194 H560" fill="none" stroke="#2a6a2a" stroke-width="1.6"/>
+<circle cx="460" cy="194" r="3" fill="#2a6a2a"/><circle cx="560" cy="194" r="3" fill="#2a6a2a"/>
+<text x="52" y="232" >button 02  (row 0, column 2)  terminal A</text>
+<path d="M460,228 H508 V228 H560" fill="none" stroke="#2a6a2a" stroke-width="1.6"/>
+<circle cx="460" cy="228" r="3" fill="#2a6a2a"/><circle cx="560" cy="228" r="3" fill="#2a6a2a"/>
+<text x="52" y="266" >button 03  (row 0, column 3)  terminal A</text>
+<path d="M460,262 H522 V262 H560" fill="none" stroke="#2a6a2a" stroke-width="1.6"/>
+<circle cx="460" cy="262" r="3" fill="#2a6a2a"/><circle cx="560" cy="262" r="3" fill="#2a6a2a"/>
+<text x="52" y="300" >button 10  (row 1, column 0)  terminal A</text>
+<path d="M460,296 H480 V296 H560" fill="none" stroke="#2a6a2a" stroke-width="1.6"/>
+<circle cx="460" cy="296" r="3" fill="#2a6a2a"/><circle cx="560" cy="296" r="3" fill="#2a6a2a"/>
+<text x="52" y="334" >button 11  (row 1, column 1)  terminal A</text>
+<path d="M460,330 H494 V330 H560" fill="none" stroke="#2a6a2a" stroke-width="1.6"/>
+<circle cx="460" cy="330" r="3" fill="#2a6a2a"/><circle cx="560" cy="330" r="3" fill="#2a6a2a"/>
+<text x="52" y="368" >button 12  (row 1, column 2)  terminal A</text>
+<path d="M460,364 H508 V364 H560" fill="none" stroke="#2a6a2a" stroke-width="1.6"/>
+<circle cx="460" cy="364" r="3" fill="#2a6a2a"/><circle cx="560" cy="364" r="3" fill="#2a6a2a"/>
+<text x="52" y="402" >button 13  (row 1, column 3)  terminal A</text>
+<path d="M460,398 H522 V398 H560" fill="none" stroke="#2a6a2a" stroke-width="1.6"/>
+<circle cx="460" cy="398" r="3" fill="#2a6a2a"/><circle cx="560" cy="398" r="3" fill="#2a6a2a"/>
+<text x="52" y="436" >button 20  (row 2, column 0)  terminal A</text>
+<path d="M460,432 H480 V432 H560" fill="none" stroke="#2a6a2a" stroke-width="1.6"/>
+<circle cx="460" cy="432" r="3" fill="#2a6a2a"/><circle cx="560" cy="432" r="3" fill="#2a6a2a"/>
+<text x="52" y="470" >button 21  (row 2, column 1)  terminal A</text>
+<path d="M460,466 H494 V466 H560" fill="none" stroke="#2a6a2a" stroke-width="1.6"/>
+<circle cx="460" cy="466" r="3" fill="#2a6a2a"/><circle cx="560" cy="466" r="3" fill="#2a6a2a"/>
+<text x="52" y="504" >button 22  (row 2, column 2)  terminal A</text>
+<path d="M460,500 H508 V500 H560" fill="none" stroke="#2a6a2a" stroke-width="1.6"/>
+<circle cx="460" cy="500" r="3" fill="#2a6a2a"/><circle cx="560" cy="500" r="3" fill="#2a6a2a"/>
+<text x="52" y="538" >button 23  (row 2, column 3)  terminal A</text>
+<path d="M460,534 H522 V534 H560" fill="none" stroke="#2a6a2a" stroke-width="1.6"/>
+<circle cx="460" cy="534" r="3" fill="#2a6a2a"/><circle cx="560" cy="534" r="3" fill="#2a6a2a"/>
+<text x="52" y="572" >button 30  (row 3, column 0)  terminal A</text>
+<path d="M460,568 H480 V568 H560" fill="none" stroke="#2a6a2a" stroke-width="1.6"/>
+<circle cx="460" cy="568" r="3" fill="#2a6a2a"/><circle cx="560" cy="568" r="3" fill="#2a6a2a"/>
+<text x="52" y="606" >button 31  (row 3, column 1)  terminal A</text>
+<path d="M460,602 H494 V602 H560" fill="none" stroke="#2a6a2a" stroke-width="1.6"/>
+<circle cx="460" cy="602" r="3" fill="#2a6a2a"/><circle cx="560" cy="602" r="3" fill="#2a6a2a"/>
+<text x="52" y="640" >button 32  (row 3, column 2)  terminal A</text>
+<path d="M460,636 H508 V636 H560" fill="none" stroke="#2a6a2a" stroke-width="1.6"/>
+<circle cx="460" cy="636" r="3" fill="#2a6a2a"/><circle cx="560" cy="636" r="3" fill="#2a6a2a"/>
+<text x="52" y="674" >button 33  (row 3, column 3)  terminal A</text>
+<path d="M460,670 H522 V670 H560" fill="none" stroke="#2a6a2a" stroke-width="1.6"/>
+<circle cx="460" cy="670" r="3" fill="#2a6a2a"/><circle cx="560" cy="670" r="3" fill="#2a6a2a"/>
+<text x="52" y="718" font-size="12">terminal B of all 16: one daisy-chained ground wire</text>
+<text x="52" y="736" font-size="12">to an ESP32 GND pin (internal pull-ups, pressed = LOW)</text>
+<rect x="940" y="100" width="520" height="330" rx="8" fill="#f0e6d8" stroke="#333" stroke-width="1.5"/>
+<text x="1200.0" y="120" text-anchor="middle" font-weight="bold">Level board (2 x 8 cm prototype board)</text>
+<text x="952" y="146" font-size="12">74AHCT125 pin 1 1OE: GND (buffer 1 on)</text>
+<text x="952" y="163" font-size="12">74AHCT125 pin 2 1A: GPIO2 LED_DATA</text>
+<text x="952" y="180" font-size="12">74AHCT125 pin 3 1Y: 330 ohm -&gt; pixel 00 DIN</text>
+<text x="952" y="197" font-size="12">74AHCT125 pin 4 2OE: GND</text>
+<text x="952" y="214" font-size="12">74AHCT125 pin 5 2A: GPIO39 TM_CLK</text>
+<text x="952" y="231" font-size="12">74AHCT125 pin 6 2Y: display CLK</text>
+<text x="952" y="248" font-size="12">74AHCT125 pin 7 GND: GND</text>
+<text x="952" y="265" font-size="12">74AHCT125 pin 8 3Y: display DIO</text>
+<text x="952" y="282" font-size="12">74AHCT125 pin 9 3A: GPIO40 TM_DIO</text>
+<text x="952" y="299" font-size="12">74AHCT125 pin 10 3OE: GND</text>
+<text x="952" y="316" font-size="12">74AHCT125 pin 11 4Y: not connected</text>
+<text x="952" y="333" font-size="12">74AHCT125 pin 12 4A: GND (unused input tied low)</text>
+<text x="952" y="350" font-size="12">74AHCT125 pin 13 4OE: 5 V (buffer 4 off)</text>
+<text x="952" y="367" font-size="12">74AHCT125 pin 14 VCC: 5 V + 100 nF to GND</text>
+<text x="952" y="392" font-size="12">Divider: 5 V - 10k - GPIO1 - 10k - GND, 100 nF GPIO1 to GND</text>
+<text x="952" y="409" font-size="12">5.0 V on the rail reads 2.5 V at GPIO1</text>
+<path d="M840,180 H880 V180 H940" fill="none" stroke="#d07000" stroke-width="2.0"/>
+<circle cx="840" cy="180" r="3" fill="#d07000"/><circle cx="940" cy="180" r="3" fill="#d07000"/>
+<path d="M840,240 H892 V240 H940" fill="none" stroke="#d07000" stroke-width="2.0"/>
+<circle cx="840" cy="240" r="3" fill="#d07000"/><circle cx="940" cy="240" r="3" fill="#d07000"/>
+<path d="M840,300 H904 V300 H940" fill="none" stroke="#d07000" stroke-width="2.0"/>
+<circle cx="840" cy="300" r="3" fill="#d07000"/><circle cx="940" cy="300" r="3" fill="#d07000"/>
+<path d="M840,360 H916 V360 H940" fill="none" stroke="#d07000" stroke-width="2.0"/>
+<circle cx="840" cy="360" r="3" fill="#d07000"/><circle cx="940" cy="360" r="3" fill="#d07000"/>
+<rect x="940" y="460" width="250" height="150" rx="8" fill="#e6f6e6" stroke="#333" stroke-width="1.5"/>
+<text x="1065.0" y="480" text-anchor="middle" font-weight="bold">16 WS2812B pixels</text>
+<text x="950" y="500" font-size="12">chain: 00 01 02 03 13 12 11 10</text>
+<text x="950" y="518" font-size="12">20 21 22 23 33 32 31 30</text>
+<text x="950" y="540" font-size="12">DOUT of one -&gt; DIN of the next;</text>
+<text x="950" y="558" font-size="12">5 V and GND daisy-chained (22 AWG)</text>
+<text x="950" y="576" font-size="12">one pixel glued under each halo</text>
+<rect x="1210" y="460" width="250" height="150" rx="8" fill="#e6e6f6" stroke="#333" stroke-width="1.5"/>
+<text x="1335.0" y="480" text-anchor="middle" font-weight="bold">TM1637 4-digit display</text>
+<text x="1220" y="500" font-size="12">VCC 5 V, GND from the board</text>
+<text x="1220" y="518" font-size="12">CLK from 74AHCT125 2Y (pin 6)</text>
+<text x="1220" y="536" font-size="12">DIO from 74AHCT125 3Y (pin 8)</text>
+<text x="1220" y="554" font-size="12">write-only: firmware never reads DIO</text>
+<path d="M1060,430 V460 M1330,430 V460" stroke="#d07000" stroke-width="2" fill="none"/>
+<rect x="940" y="640" width="250" height="90" rx="8" fill="#eeeeee" stroke="#333" stroke-width="1.5"/>
+<text x="1065.0" y="660" text-anchor="middle" font-weight="bold">Piezo buzzer module</text>
+<text x="950" y="680" font-size="12">S to GPIO41, - to ESP32 GND</text>
+<text x="950" y="698" font-size="12">middle pin not used</text>
+<path d="M840,420 H900 V676 H940" fill="none" stroke="#555555" stroke-width="2.0"/>
+<circle cx="840" cy="420" r="3" fill="#555555"/><circle cx="940" cy="676" r="3" fill="#555555"/>
+<rect x="1210" y="640" width="250" height="90" rx="8" fill="#f6d0d0" stroke="#333" stroke-width="1.5"/>
+<text x="1335.0" y="660" text-anchor="middle" font-weight="bold">Menu button (12 mm)</text>
+<text x="1220" y="680" font-size="12">one terminal to GPIO42</text>
+<text x="1220" y="698" font-size="12">other terminal to GND</text>
+<path d="M840,480 H920 V750 H1335 V730" fill="none" stroke="#555555" stroke-width="2"/>
+<rect x="20" y="870" width="190" height="100" rx="8" fill="#dddddd" stroke="#333" stroke-width="1.5"/>
+<text x="115.0" y="890" text-anchor="middle" font-weight="bold">5 V 3 A adapter</text>
+<text x="30" y="932" font-size="11">plug-in, 5.5 x 2.1 mm,</text>
+<text x="30" y="948" font-size="11">centre positive, regulated</text>
+<rect x="240" y="870" width="170" height="100" rx="8" fill="#dddddd" stroke="#333" stroke-width="1.5"/>
+<text x="325.0" y="890" text-anchor="middle" font-weight="bold">Panel DC jack</text>
+<text x="250" y="932" font-size="11">rated 3 A or more</text>
+<rect x="440" y="870" width="150" height="100" rx="8" fill="#f6d0d0" stroke="#333" stroke-width="1.5"/>
+<text x="515.0" y="890" text-anchor="middle" font-weight="bold">Rocker switch</text>
+<rect x="620" y="870" width="260" height="100" rx="8" fill="#f6e1e1" stroke="#333" stroke-width="1.5"/>
+<text x="750.0" y="890" text-anchor="middle" font-weight="bold">5V lever connector (5 ports)</text>
+<text x="628" y="906" font-size="10">rocker out</text>
+<text x="628" y="919" font-size="10">1N5819 anode</text>
+<text x="628" y="932" font-size="10">board 5 V (74AHCT125, divider, display)</text>
+<text x="628" y="945" font-size="10">pixel 00 VDD</text>
+<text x="628" y="958" font-size="10">capacitor +</text>
+<rect x="910" y="870" width="170" height="100" rx="8" fill="#eeeeee" stroke="#333" stroke-width="1.5"/>
+<text x="995.0" y="890" text-anchor="middle" font-weight="bold">1000 uF 10 V</text>
+<text x="920" y="932" font-size="11">across the two levers</text>
+<rect x="1110" y="870" width="160" height="100" rx="8" fill="#eeeeee" stroke="#333" stroke-width="1.5"/>
+<text x="1190.0" y="890" text-anchor="middle" font-weight="bold">Diode 1N5819</text>
+<text x="1120" y="932" font-size="11">band towards the ESP32</text>
+<rect x="1290" y="870" width="190" height="100" rx="8" fill="#e0e0f6" stroke="#333" stroke-width="1.5"/>
+<text x="1385.0" y="890" text-anchor="middle" font-weight="bold">GND lever (5 ports)</text>
+<text x="1296" y="906" font-size="10">DC jack -</text>
+<text x="1296" y="919" font-size="10">ESP32 GND</text>
+<text x="1296" y="932" font-size="10">board GND</text>
+<text x="1296" y="945" font-size="10">pixel 00 GND</text>
+<text x="1296" y="958" font-size="10">capacitor -</text>
+<path d="M210,920 H240" stroke="#c00000" stroke-width="3" fill="none"/>
+<path d="M410,920 H440" stroke="#c00000" stroke-width="3" fill="none"/>
+<path d="M590,920 H620" stroke="#c00000" stroke-width="3" fill="none"/>
+<path d="M880,920 H910" stroke="#c00000" stroke-width="3" fill="none"/>
+<path d="M1080,920 H1110" stroke="#c00000" stroke-width="3" fill="none"/>
+<path d="M1190,870 V732 H840" stroke="#c00000" stroke-width="3" fill="none"/>
+<text x="20" y="1000" font-size="12">22 AWG from the jack through the switch to the lever connectors and along the pixel chain. The ESP32 gets 5 V only through the diode, so a USB cable never feeds the LEDs.</text>
+<text x="20" y="1018" font-size="12">Firmware keeps LED_DATA, TM_CLK and TM_DIO low while VSENSE reads no 5 V rail (USB-only), so the unpowered 74AHCT125 is never driven.</text>
+</svg>

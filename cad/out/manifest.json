@@ -1,0 +1,75 @@
+{
+ "top-tile": {
+  "stl": "out/stl/top-tile.stl",
+  "step": "out/step/top-tile.step",
+  "orientation": "top face on the bed (cups and ribs up)",
+  "qty": 4,
+  "material": "PLA, dark colour",
+  "bbox": [
+   -73.9,
+   -73.9,
+   0.0,
+   73.9,
+   73.9,
+   6.0
+  ],
+  "volume_mm3": 34465.76,
+  "area_mm2": 29647.33
+ },
+ "tray": {
+  "stl": "out/stl/tray.stl",
+  "step": "out/step/tray.step",
+  "orientation": "floor on the bed (open top up)",
+  "qty": 3,
+  "material": "PLA, dark colour",
+  "bbox": [
+   -73.9,
+   -73.9,
+   0.0,
+   73.9,
+   73.9,
+   63.0
+  ],
+  "volume_mm3": 123693.24,
+  "area_mm2": 112958.67
+ },
+ "power-tray": {
+  "stl": "out/stl/power-tray.stl",
+  "step": "out/step/power-tray.step",
+  "orientation": "floor on the bed (open top up)",
+  "qty": 1,
+  "material": "PLA, dark colour",
+  "bbox": [
+   -73.9,
+   -73.9,
+   0.0,
+   73.9,
+   73.9,
+   63.0
+  ],
+  "volume_mm3": 128489.97,
+  "area_mm2": 116956.14
+ },
+ "halo-ring": {
+  "stl": "out/stl/halo-ring.stl",
+  "step": "out/step/halo-ring.step",
+  "orientation": "top face on the bed (LED recess up)",
+  "qty": 16,
+  "material": "PLA, translucent natural/white",
+  "bbox": [
+   -32.0,
+   -32.0,
+   0.0,
+   32.0,
+   32.0,
+   8.0
+  ],
+  "volume_mm3": 16013.07,
+  "area_mm2": 7200.84
+ },
+ "_assembly": {
+  "step": "out/step/led-button-game-table-assembly.step",
+  "parts": 154,
+  "pose": "buttons at rest"
+ }
+}
